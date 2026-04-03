@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Quicksand', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            /* Gradasi Maroon */
+            background: linear-gradient(135deg, #800000 0%, #4d0000 100%);
+            color: white;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Container Utama */
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Styling Section */
+        section {
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        h1, h2 {
+            margin-bottom: 20px;
+            color: #ffcccb; /* Pink pucat agar kontras dengan maroon */
+            font-weight: 700;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 25px;
+            border-radius: 20px;
+            width: 100%;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        /* Biodata List */
+        .biodata-list {
+            list-style: none;
+            text-align: left;
+            display: inline-block;
+        }
+
+        .biodata-list li {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .biodata-list b {
+            color: #ff9999;
+        }
+
+        /* Hobi Chips */
+        .hobi-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .hobi-item {
+            background: #a52a2a;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+
+        .hobi-item:hover {
+            transform: scale(1.1);
+            background: #ff4d4d;
+        }
+
+        /* Kontak Button */
+        .btn-contact {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 30px;
+            background: white;
+            color: #800000;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .btn-contact:hover {
+            background: #ffcccb;
+            transform: translateY(-5px);
+        }
+
+        /* Navigasi Sederhana */
+        nav {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 100;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: flex;
+            gap: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Animasi Floating */
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#hobi">Hobi</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="home" data-aos="fade-up">
+            <h1 class="floating">Halo! 👋</h1>
+            <div class="card">
+                <h2>Biodata</h2>
+                <ul class="biodata-list">
+                    <li><b>Nama:</b> Ni Kadek Risya Aura Dewi</li>
+                    <li><b>Umur:</b> 17 Tahun</li>
+                    <li><b>Kelas:</b> XI A3</li>
+                    <li><b>Sekolah:</b> SMA Negeri 2 Mengwi</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="tentang" data-aos="fade-right">
+            <div class="card">
+                <h2>Tentang Saya</h2>
+                <p>Saya adalah seorang pelajar yang senang mengeksplorasi hal baru, terutama dalam bidang teknologi dan seni budaya. Saya percaya bahwa belajar adalah proses seumur hidup.</p>
+            </div>
+        </section>
+
+        <section id="hobi" data-aos="zoom-in">
+            <h2>Hobi & Minat</h2>
+            <div class="hobi-container">
+                <div class="hobi-item">Menonton film</div>
+                <div class="hobi-item">Mendengarkan musik</div>
+        </section>
+
+        <section id="kontak" data-aos="flip-up">
+            <div class="card">
+                <h2>Kontak</h2>
+                <p>Mari berteman atau bekerja sama!</p>
+                <a href="mailto:emailanda@gmail.com" class="btn-contact">Kirim Email</a>
+                <br>
+                <a href="https://www.instagram.com/risyauraa_?igsh=MWwzenB4ZmEwb203aQ==" class="btn-contact" style="background: transparent; border: 2px solid white; color: white;">Instagram</a>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: false
+        });
+    </script>
+</body>
+</html>
